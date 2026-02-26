@@ -1,0 +1,13 @@
+syspin_corp
+IndicF5/test_runs
+IndicF5/checkpoints
+IndicF5/wandb
+syspin_eval
+data/
+unnorm_data/
+syspin_eval*
+IndicVoicesR
+*wav
+base_run_continue
+vocab.txt
+*pt
